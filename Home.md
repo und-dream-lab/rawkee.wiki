@@ -1,1 +1,1 @@
-Welcome to the RawKee Python Edition (REP) wiki!
+Welcome to the RawKee Python Edition (RawKee PE - RPE) wiki!
